@@ -1,0 +1,11 @@
+psycopg[binary]
+pgvector
+pandas
+python-dotenv
+fastembed
+onnxruntime==1.18.1
+google-generativeai
+streamlit
+pydantic
+notebook
+python-docx
